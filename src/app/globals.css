@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F7F6EF;
+  --color-purple: #4E2A5E;
+  --color-green: #2D6A4F;
+  --color-teal: #2D6A4F;
+  --color-sage: #DDE8D8;
+  --color-red: #B33939;
+  --color-gold: #D6A55D;
+  --color-navy: #243746;
+  --color-paper: #FFFFFF;
+  --color-ink: #243746;
+  --color-ink-muted: #52626E;
+  --color-border: #E2E0D5;
+  --color-error: #B33939;
+
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-devanagari: var(--font-noto-devanagari), system-ui, sans-serif;
+}
+
+:root {
+  --theme-accent: #4E2A5E;
+  --theme-surface: #F7F6EF;
+  --theme-highlight: #B33939;
+  --theme-ink: #243746;
+}
+
+[data-theme="childcare"] {
+  --theme-accent: #4E2A5E;
+  --theme-surface: #F7F6EF;
+  --theme-highlight: #B33939;
+  --theme-ink: #243746;
+}
+
+[data-theme="akshya-patra"] {
+  --theme-accent: #D6A55D;
+  --theme-surface: #F7F6EF;
+  --theme-highlight: #2D6A4F;
+  --theme-ink: #243746;
+}
+
+[data-theme="mission-2040"] {
+  --theme-accent: #2D6A4F;
+  --theme-surface: #DDE8D8;
+  --theme-highlight: #243746;
+  --theme-ink: #243746;
+}
+
+[data-theme="donate"] {
+  --theme-accent: #D6A55D;
+  --theme-surface: #243746;
+  --theme-highlight: #F7F6EF;
+  --theme-ink: #F7F6EF;
+}
+
+html {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html[lang="hi"] body {
+  font-family: var(--font-devanagari), var(--font-sans);
+  line-height: 1.8;
+  letter-spacing: 0;
+}
+
+html[lang="hi"] h1,
+html[lang="hi"] h2,
+html[lang="hi"] h3 {
+  font-family: var(--font-devanagari), var(--font-display);
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-purple);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
